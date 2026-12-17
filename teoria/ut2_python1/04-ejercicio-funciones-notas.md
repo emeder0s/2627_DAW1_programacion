@@ -111,4 +111,5 @@ Nota más alta: 8.0
 
 
 [SOLUCIÓN](./04-solucion_notas.py)
+
 [SOLUCIÓN AMPLIACIÓN](./04-solucion_notas_ampliacion.py)
