@@ -14,7 +14,7 @@
 |19/11/26|[Variables, tipos, conversiones, entrada y salida](./teoria/ut2_python1/02-variables-tipos-conversiones-entrada-salida.md)|
 |19/11/26|[Estructuras de control](./teoria/ut2_python1/03-estructuras-de-control.md)|
 |20/11/26|[Ejercicios prácticos de Python](./teoria/ut2_python1/ejercicios-practicos.md)|
-|30/11/26|[Ejercicios - Funciones](./teoria/ut2_python1/ejercicio-funciones-notas.md)|
+|30/11/26|[Ejercicios - Funciones: las notas de un alumno](./teoria/ut2_python1/ejercicio-funciones-notas.md)|
 
 
 
