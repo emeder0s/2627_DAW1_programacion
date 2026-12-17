@@ -381,3 +381,4 @@ Fecha de nacimiento (dd/mm/aaaa): 29/12/1999
 4+2 = 6
 Tu número de la suerte es 6
 ```
+[SOLUCIÓN](./05-soluciones_ejercicios_practicos.zip)

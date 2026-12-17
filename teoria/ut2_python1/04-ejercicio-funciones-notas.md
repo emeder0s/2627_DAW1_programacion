@@ -107,3 +107,8 @@ Nota más alta: 8.0
 - [ ] Todas las funciones están antes del programa principal.
 - [ ] Con los datos de los dos ejemplos, la salida es exactamente igual.
 - [ ] Han probado con una media de justo 5, de justo 7 y de justo 9.
+
+
+
+[SOLUCIÓN](./04-solucion_notas.py)
+[SOLUCIÓN AMPLIACIÓN](./04-solucion_notas_ampliacion.py)
